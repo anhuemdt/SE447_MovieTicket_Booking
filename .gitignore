@@ -1,0 +1,41 @@
+# Tệp hệ thống và cấu hình
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+
+# -----------------
+# 1. Dành cho Backend (C# .NET và Python)
+# -----------------
+
+# C# (.NET)
+/02_SourceCode/Backend/bin/
+/02_SourceCode/Backend/obj/
+.vs/
+*.pdb
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.venv/
+env/
+
+# -----------------
+# 2. Dành cho Frontend (Node/JS/React)
+# -----------------
+
+/02_SourceCode/Frontend/node_modules/
+/02_SourceCode/Frontend/dist/
+/02_SourceCode/Frontend/build/
+npm-debug.log
+yarn-error.log
+
+# -----------------
+# 3. Dành cho Database (Tập tin cục bộ)
+# -----------------
+# Ví dụ cho SQL Server
+*.mdf
+*.ldf
